@@ -1,0 +1,25 @@
+.superContainer {
+    display: flex;
+    height: 400px;
+    width: 500px;
+    flex-direction: column;
+    border: 2px solid orangered;
+}
+
+body {
+    background-color: rgb(33, 27, 27);
+}
+
+button {
+    margin-top: 30px;
+}
+
+.container {
+    display: flex;
+    flex: auto;
+}
+
+.subContainer {
+    flex: auto;
+    background-color: lightblue;
+}
