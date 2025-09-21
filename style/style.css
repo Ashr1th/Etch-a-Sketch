@@ -22,4 +22,5 @@ button {
 .subContainer {
     flex: auto;
     background-color: lightblue;
+    opacity: 0;
 }

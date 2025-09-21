@@ -23,16 +23,22 @@ const everySubCon = document.querySelectorAll(".subContainer");
 
 everySubCon.forEach((con) => {
     con.addEventListener("mouseover", (event) => {
-        event.target.style.backgroundColor = "pink"
+        let currentOpacity = Number(window.getComputedStyle(event.target).opacity);
+        if (currentOpacity < 1)
+            event.target.style.opacity = currentOpacity + 0.1;
     });
 });
 
+// console.log(document.body.style.backgroundColor);
+console.log(window.getComputedStyle(document.body).backgroundColor);
 const button = document.createElement("button");
 button.textContent = "Reset";
 document.body.appendChild(button);
 
 button.addEventListener("click", () => {
     everySubCon.forEach((con) => {
-        con.style.backgroundColor = "lightblue";
+        // con.style.backgroundColor = "lightblue";
+        con.style.opacity = 0;
+        // console.log(window.getComputedStyle(con).opacity);
     });
 });
